@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Katsina Biodiversity",
+    "slug": "katsinabiodiversity",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/yS.jpg",
+    "scheme": "KatsinaBiodiversity",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/ms.jpg",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.KatsinaBiodiversity"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/ms.jpg"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/ms.jpg",
+          "resizeMode": "cover",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "config": {
+      "googleMaps": {
+        "apiKey": "AIzaSyCvnIG6Ao_yMR-p8VCLECwFRmpkICoCRMY"
+      }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c0a2ddf4-a970-4283-b1a2-42d274d2b37a"
+      }
+    }
+  }
+}
